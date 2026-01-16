@@ -1,0 +1,66 @@
+body {
+    background: linear-gradient(135deg, #3498db, #2c3e50);
+    font-family: Arial;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: #fff;
+    width: 300px;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.face {
+    margin-bottom: 20px;
+}
+
+.eyes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.eye {
+    width: 30px;
+    height: 30px;
+    background: #eee;
+    border-radius: 50%;
+    position: relative;
+}
+
+.eye::after {
+    content: '';
+    width: 10px;
+    height: 10px;
+    background: #000;
+    border-radius: 50%;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #3498db;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+a {
+    color: #667eea;
+    text-decoration: none;
+}

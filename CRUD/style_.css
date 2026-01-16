@@ -1,0 +1,254 @@
+/* GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* BODY */
+body {
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+/* NAVBAR */
+.navbar {
+    height: 70px;               /* Increase navbar height to fit bigger logo */
+    display: flex;
+    align-items: center;         /* Vertically center logo & other items */
+    justify-content: space-between; /* Keep logo on left, logout on right */
+    padding: 0 20px;
+    background: linear-gradient(135deg, #3498db, #2c3e50);
+    color: white;
+}
+
+/* Logo */
+.navbar .logo {
+    display: flex;
+    align-items: center;
+    font-size: 28px;            /* Slightly bigger text */
+    font-weight: bold;
+    gap: 15px;                  /* Space between logo image and text */
+}
+
+.navbar .logout a {
+   color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 15px;
+    background-color: rgba(255,255,255,0.2);
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.navbar .logout a:hover {
+  background-color: rgba(255,255,255,0.4);
+}
+
+/* CARD */
+.card {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+/* SYSTEM OVERVIEW */
+.overview .stats {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.stat-item {
+    background-color: #3498db;
+    color: white;
+    flex: 1 1 150px;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.stat-value {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.stat-label {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* BUTTONS */
+.btn {
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: bold;
+    margin-right: 5px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: #3498db;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+}
+
+.btn-success {
+    background-color: #2ecc71;
+    color: white;
+}
+
+.btn-success:hover {
+    background-color: #27ae60;
+}
+
+.btn-warning {
+    background-color: #f1c40f;
+    color: white;
+}
+
+.btn-warning:hover {
+    background-color: #d4ac0d;
+}
+
+.btn-danger {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.btn-danger:hover {
+    background-color: #c0392b;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+table th {
+    background-color: #3498db;
+    color: white;
+}
+
+table tr:nth-child(even){
+    background-color: #f2f2f2;
+}
+
+/* FORMS */
+form label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="email"],
+form select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 768px) {
+    .overview .stats {
+        flex-direction: column;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+.se{
+    background-color: #2980b9;
+    color: black;
+}
+
+/* FORM CARD */
+.form-card {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+/* FORM LABEL */
+.form-card label {
+    display: block;
+    font-weight: bold;
+    margin: 15px 0 5px;
+}
+
+/* FORM INPUTS */
+.form-card input[type="text"],
+.form-card input[type="email"],
+.form-card select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* FORM BUTTONS */
+.form-card button {
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.form-card .btn {
+    padding: 10px 20px;
+    font-size: 14px;
+}
+
+/* Navbar Logo */
+.navbar .logo {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    gap: 5px; /* space between logo and text */
+}
+
+.navbar .logo-img {
+    height: 80px;               /* Bigger logo */
+    width: auto;                /* Maintain aspect ratio */
+}
+
